@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "250507124704",
+    "project_id": "flutter-bitcoin-ee1ef",
+    "storage_bucket": "flutter-bitcoin-ee1ef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250507124704:android:09877bb2a04a1d03299585",
+        "android_client_info": {
+          "package_name": "com.shopverse.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgK9a3brO17FgCwVhdAKpuXifIfD-ikCU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
